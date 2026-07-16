@@ -1,0 +1,6 @@
+{
+  "name": "Undangan Digital Assidah",
+  "description": "A beautiful interactive digital birthday greeting and invitation for Assidah featuring pastel pink and baby blue colors, flower explosions, rain effects, countdowns, customized scrolls, and interactive elements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
